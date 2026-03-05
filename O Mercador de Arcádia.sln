@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "O Mercador de Arcádia", "O Mercador de Arcádia\O Mercador de Arcádia.csproj", "{FFFA180C-1CDB-4E40-9165-2115FBAA6179}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFFA180C-1CDB-4E40-9165-2115FBAA6179}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFFA180C-1CDB-4E40-9165-2115FBAA6179}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFFA180C-1CDB-4E40-9165-2115FBAA6179}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFFA180C-1CDB-4E40-9165-2115FBAA6179}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81954977-C9ED-48A3-B236-E2EA05C454A7}
+	EndGlobalSection
+EndGlobal
